@@ -7,7 +7,7 @@ from reportlab.lib.pagesizes import letter
 
 # ========== Setup Mistral API ==========
 client = OpenAI(
-    api_key="CIPZjAc7pvxFnPWXGKV9npDS4jgwNG0x",  # 🔐 Replace with your Mistral API Key
+    api_key="",  # 🔐 Replace with your Mistral API Key
     base_url="https://api.mistral.ai/v1"
 )
 
